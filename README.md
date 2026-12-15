@@ -10,7 +10,7 @@ python3 -m venv ~/.venvs/thetis
 ~/.venvs/thetis/bin/pip install pyscard fido2
 ```
 
-then try if it works:
+then try if it works (make sure to have your thetis stick plugged in first):
 ```
 ~/.venvs/thetis/bin/python thetis_totp.py
 ```
