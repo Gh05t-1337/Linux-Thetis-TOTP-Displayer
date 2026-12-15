@@ -1,5 +1,5 @@
 # Linux-Thetis-TOTP-Displayer
-simple python script to display TOTP codes from a Thetis security key, written for linux
+a simple python script to display TOTP codes from a Thetis security key, written for linux, because i couldn't find any open source linux tool for this.
 
 # Usage
 first install and configure some stuff:
